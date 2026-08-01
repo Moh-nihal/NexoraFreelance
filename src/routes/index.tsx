@@ -65,9 +65,6 @@ function Index() {
       <Loader />
       <Navbar />
       <main>
-        <h1 className="sr-only">
-          Nexora Digital Agency — creative marketing, branding and technology studio
-        </h1>
         <Hero />
         <BrandMarquee />
         <About />
