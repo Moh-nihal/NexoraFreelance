@@ -12,4 +12,6 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Netlify deploy target (overrides the Cloudflare default used in Lovable sandboxes).
+  nitro: { preset: "netlify" },
 });
