@@ -123,7 +123,7 @@ export function Footer() {
           <span className="marquee-track absolute inset-0 h-px w-[200%] bg-[linear-gradient(90deg,transparent,var(--accent),transparent)] opacity-70" />
         </div>
 
-        <div className="mt-8 flex flex-col items-center justify-between gap-4 text-xs text-ink-foreground/50 sm:flex-row">
+        <div className="mt-8 flex flex-col items-center justify-between gap-4 text-xs text-ink-foreground/50 sm:flex-row sm:pr-16">
           <p>© {new Date().getFullYear()} Nexora Digital Agency. All rights reserved.</p>
           <p className="flex gap-6">
             <a href="#home" className="transition-colors hover:text-accent">

@@ -42,7 +42,7 @@ export function CtaAndContact() {
               <div aria-hidden className="absolute inset-0 opacity-80">
                 <div className="animate-blob absolute -top-24 left-10 h-72 w-72 rounded-full bg-primary/50 blur-[110px]" />
                 <div
-                  className="animate-blob absolute -right-10 bottom--10 h-72 w-72 rounded-full bg-accent/40 blur-[110px]"
+                  className="animate-blob absolute -right-10 -bottom-10 h-72 w-72 rounded-full bg-accent/40 blur-[110px]"
                   style={{ animationDelay: "-10s" }}
                 />
               </div>
@@ -129,8 +129,9 @@ export function CtaAndContact() {
                         y1={i * 26}
                         x2="400"
                         y2={i * 26}
-                        stroke="url(#road)"
+                        stroke="var(--primary)"
                         strokeWidth="1"
+                        opacity="0.18"
                       />
                     ))}
                     {Array.from({ length: 14 }).map((_, i) => (
@@ -140,8 +141,9 @@ export function CtaAndContact() {
                         y1="0"
                         x2={i * 30}
                         y2="220"
-                        stroke="url(#road)"
+                        stroke="var(--primary)"
                         strokeWidth="1"
+                        opacity="0.18"
                       />
                     ))}
                     <path
