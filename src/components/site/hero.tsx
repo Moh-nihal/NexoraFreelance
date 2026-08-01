@@ -4,6 +4,8 @@ import heroDashboard from "@/assets/hero-dashboard.png";
 import { Counter, Magnetic } from "./primitives";
 
 const WORDS = ["Digital Solutions", "Creative Strategy", "Performance Ads", "Brand Design"];
+/** Widest phrase — used as an invisible sizer so the typewriter never changes layout height. */
+const LONGEST_WORD = "Creative Strategy";
 
 const STATS = [
   { value: 150, suffix: "+", label: "Projects Delivered" },
@@ -96,7 +98,7 @@ export function Hero() {
         className="pointer-events-none absolute top-0 left-0 -z-10 hidden h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,color-mix(in_oklab,var(--primary)_16%,transparent),transparent_65%)] blur-2xl lg:block"
       />
 
-      <div className="container-x grid items-center gap-16 lg:grid-cols-[1.05fr_1fr] lg:gap-10">
+      <div className="container-x grid items-start gap-16 lg:grid-cols-[1.05fr_1fr] lg:items-center lg:gap-10">
         <div>
           <div className="reveal reveal-in inline-flex items-center gap-2 rounded-full border border-border bg-card/70 px-4 py-2 text-xs font-semibold tracking-wide text-muted-foreground backdrop-blur">
             <span className="flex h-5 w-5 items-center justify-center rounded-full bg-highlight/15 text-highlight">
@@ -105,10 +107,17 @@ export function Hero() {
             Full-service growth partner since 2018
           </div>
 
-          <h1 className="mt-6 text-[2.6rem] leading-[1.03] font-bold text-balance sm:text-6xl lg:text-[4.2rem]">
-            Grow Your Brand With Powerful{" "}
-            <span className="text-gradient">{typed || "\u00A0"}</span>
-            <span className="animate-caret ml-0.5 inline-block h-[0.9em] w-[3px] translate-y-[0.08em] rounded-full bg-highlight align-middle" />
+          <h1 className="mt-6 text-[2.6rem] leading-[1.03] font-bold sm:text-6xl lg:text-[4.2rem]">
+            <span className="block text-pretty">Grow Your Brand With Powerful</span>
+            <span className="relative mt-1 block min-h-[1.15em]">
+              <span className="invisible select-none" aria-hidden="true">
+                {LONGEST_WORD}
+              </span>
+              <span className="absolute inset-0 whitespace-nowrap">
+                <span className="text-gradient">{typed || "\u00A0"}</span>
+                <span className="animate-caret ml-0.5 inline-block h-[0.9em] w-[3px] translate-y-[0.08em] rounded-full bg-highlight align-middle" />
+              </span>
+            </span>
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
