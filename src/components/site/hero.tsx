@@ -18,7 +18,7 @@ function useTypewriter() {
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
-    const full = WORDS[index % WORDS.length];
+    const full = WORDS[index % WORDS.length] ?? "";
     const done = !deleting && text === full;
     const cleared = deleting && text === "";
     const delay = done ? 1900 : cleared ? 200 : deleting ? 34 : 78;
