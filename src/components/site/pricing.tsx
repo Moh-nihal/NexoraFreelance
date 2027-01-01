@@ -116,9 +116,7 @@ export function Pricing() {
                       <span
                         className={cn(
                           "mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full",
-                          p.popular
-                            ? "bg-accent/20 text-accent"
-                            : "bg-primary/10 text-primary",
+                          p.popular ? "bg-accent/20 text-accent" : "bg-primary/10 text-primary",
                         )}
                       >
                         <Check className="h-3 w-3" />

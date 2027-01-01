@@ -143,12 +143,7 @@ export function SectionHeading({
   tone?: "light" | "dark";
 }) {
   return (
-    <div
-      className={cn(
-        "max-w-3xl",
-        align === "center" ? "mx-auto text-center" : "text-left",
-      )}
-    >
+    <div className={cn("max-w-3xl", align === "center" ? "mx-auto text-center" : "text-left")}>
       <Reveal>
         <span
           className={cn(
@@ -192,7 +187,10 @@ export function SectionHeading({
 /** Decorative animated blobs for section backgrounds. */
 export function Blobs({ className }: { className?: string }) {
   return (
-    <div aria-hidden className={cn("pointer-events-none absolute inset-0 overflow-hidden", className)}>
+    <div
+      aria-hidden
+      className={cn("pointer-events-none absolute inset-0 overflow-hidden", className)}
+    >
       <div className="animate-blob absolute -top-24 -left-24 h-[26rem] w-[26rem] rounded-full bg-primary/25 blur-[110px]" />
       <div
         className="animate-blob absolute -right-32 top-10 h-[24rem] w-[24rem] rounded-full bg-accent/25 blur-[120px]"

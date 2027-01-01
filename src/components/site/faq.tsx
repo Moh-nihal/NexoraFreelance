@@ -61,9 +61,7 @@ export function Faq() {
                       onClick={() => setOpen(isOpen ? null : i)}
                       className="grid w-full grid-cols-[minmax(0,1fr)_auto] items-center gap-4 p-6 text-left"
                     >
-                      <span className="font-display text-base font-semibold sm:text-lg">
-                        {f.q}
-                      </span>
+                      <span className="font-display text-base font-semibold sm:text-lg">{f.q}</span>
                       <span
                         className={cn(
                           "grid h-9 w-9 shrink-0 place-items-center rounded-full transition-all duration-500",

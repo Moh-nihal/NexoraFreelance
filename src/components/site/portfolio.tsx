@@ -12,10 +12,24 @@ import work6 from "@/assets/work-6.jpg";
 const CATEGORIES = ["All", "Brand Identity", "Social Media", "Website Design", "Video Campaigns"];
 
 const PROJECTS = [
-  { img: work1, title: "Lumora Identity System", cat: "Brand Identity", span: "lg:row-span-2", w: 1024, h: 1024 },
+  {
+    img: work1,
+    title: "Lumora Identity System",
+    cat: "Brand Identity",
+    span: "lg:row-span-2",
+    w: 1024,
+    h: 1024,
+  },
   { img: work2, title: "Feynt SaaS Platform", cat: "Website Design", span: "", w: 1024, h: 1280 },
   { img: work3, title: "Cartly Social Engine", cat: "Social Media", span: "", w: 1024, h: 900 },
-  { img: work4, title: "NorthPeak Brand Film", cat: "Video Campaigns", span: "lg:row-span-2", w: 1024, h: 1024 },
+  {
+    img: work4,
+    title: "NorthPeak Brand Film",
+    cat: "Video Campaigns",
+    span: "lg:row-span-2",
+    w: 1024,
+    h: 1024,
+  },
   { img: work5, title: "Orbita Commerce App", cat: "Website Design", span: "", w: 1024, h: 1024 },
   { img: work6, title: "MediCore Launch", cat: "Brand Identity", span: "", w: 1024, h: 1280 },
 ];

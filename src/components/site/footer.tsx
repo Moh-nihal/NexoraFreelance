@@ -35,8 +35,8 @@ export function Footer() {
               </span>
             </a>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-ink-foreground/60">
-              A creative growth studio blending brand, performance marketing and product
-              engineering for ambitious companies across Europe, the UK and the US.
+              A creative growth studio blending brand, performance marketing and product engineering
+              for ambitious companies across Europe, the UK and the US.
             </p>
             <div className="mt-6 flex gap-2">
               {[Linkedin, Twitter, Instagram, Youtube].map((Icon, i) => (
@@ -87,9 +87,7 @@ export function Footer() {
           </nav>
 
           <div>
-            <h3 className="font-display text-sm font-bold tracking-widest uppercase">
-              Newsletter
-            </h3>
+            <h3 className="font-display text-sm font-bold tracking-widest uppercase">Newsletter</h3>
             <p className="mt-5 text-sm text-ink-foreground/60">
               Monthly growth teardowns and creative breakdowns. No fluff.
             </p>

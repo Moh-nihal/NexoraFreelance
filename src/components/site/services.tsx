@@ -16,18 +16,66 @@ import {
 import { Reveal, SectionHeading } from "./primitives";
 
 const SERVICES = [
-  { icon: Megaphone, title: "Digital Marketing", body: "Full-funnel growth programs built on data, testing and creative velocity." },
-  { icon: Share2, title: "Social Media Management", body: "Always-on content, community and channel strategy that compounds." },
-  { icon: Facebook, title: "Meta Ads", body: "Creative-led paid social that scales profitably across Facebook & Instagram." },
-  { icon: BadgeDollarSign, title: "Google Ads", body: "Search, Shopping and PMax campaigns engineered for qualified pipeline." },
-  { icon: Search, title: "SEO", body: "Technical, content and authority work that wins durable organic share." },
-  { icon: Palette, title: "Branding Design", body: "Positioning, identity systems and guidelines with real market edge." },
-  { icon: PenTool, title: "Graphic Design", body: "Campaign and social design crafted to stop the scroll every time." },
-  { icon: Clapperboard, title: "Video Production", body: "Concept to final cut — commercials, brand films and UGC at scale." },
-  { icon: Film, title: "Motion Graphics", body: "Animated explainers and kinetic type that make complex ideas land." },
-  { icon: Code2, title: "Website Development", body: "Fast, accessible, conversion-obsessed sites on modern stacks." },
-  { icon: Smartphone, title: "Mobile App Development", body: "Cross-platform apps shipped with product thinking and clean code." },
-  { icon: Layers, title: "UI UX Design", body: "Research-driven interfaces that feel effortless and convert better." },
+  {
+    icon: Megaphone,
+    title: "Digital Marketing",
+    body: "Full-funnel growth programs built on data, testing and creative velocity.",
+  },
+  {
+    icon: Share2,
+    title: "Social Media Management",
+    body: "Always-on content, community and channel strategy that compounds.",
+  },
+  {
+    icon: Facebook,
+    title: "Meta Ads",
+    body: "Creative-led paid social that scales profitably across Facebook & Instagram.",
+  },
+  {
+    icon: BadgeDollarSign,
+    title: "Google Ads",
+    body: "Search, Shopping and PMax campaigns engineered for qualified pipeline.",
+  },
+  {
+    icon: Search,
+    title: "SEO",
+    body: "Technical, content and authority work that wins durable organic share.",
+  },
+  {
+    icon: Palette,
+    title: "Branding Design",
+    body: "Positioning, identity systems and guidelines with real market edge.",
+  },
+  {
+    icon: PenTool,
+    title: "Graphic Design",
+    body: "Campaign and social design crafted to stop the scroll every time.",
+  },
+  {
+    icon: Clapperboard,
+    title: "Video Production",
+    body: "Concept to final cut — commercials, brand films and UGC at scale.",
+  },
+  {
+    icon: Film,
+    title: "Motion Graphics",
+    body: "Animated explainers and kinetic type that make complex ideas land.",
+  },
+  {
+    icon: Code2,
+    title: "Website Development",
+    body: "Fast, accessible, conversion-obsessed sites on modern stacks.",
+  },
+  {
+    icon: Smartphone,
+    title: "Mobile App Development",
+    body: "Cross-platform apps shipped with product thinking and clean code.",
+  },
+  {
+    icon: Layers,
+    title: "UI UX Design",
+    body: "Research-driven interfaces that feel effortless and convert better.",
+  },
 ];
 
 export function Services() {
@@ -39,8 +87,7 @@ export function Services() {
           eyebrow="What We Do"
           title={
             <>
-              Services that cover the entire{" "}
-              <span className="text-gradient">growth stack</span>
+              Services that cover the entire <span className="text-gradient">growth stack</span>
             </>
           }
           subtitle="One accountable team across brand, performance and product — no handoffs, no finger-pointing."

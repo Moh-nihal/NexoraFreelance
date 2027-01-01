@@ -81,9 +81,7 @@ export function About() {
                     </span>
                     <div className="min-w-0">
                       <h3 className="text-lg font-semibold">{p.title}</h3>
-                      <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-                        {p.body}
-                      </p>
+                      <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{p.body}</p>
                     </div>
                   </article>
                 </Reveal>

@@ -1,10 +1,26 @@
 import { Reveal, SectionHeading } from "./primitives";
 
 const STEPS = [
-  { no: "01", title: "Discovery", body: "Audits, interviews and data deep-dives to find the real constraint on growth." },
-  { no: "02", title: "Strategy", body: "Positioning, channel mix and a 90-day roadmap with measurable targets." },
-  { no: "03", title: "Design", body: "Brand systems, creative concepts and interfaces built to convert." },
-  { no: "04", title: "Launch", body: "Ship, measure, iterate weekly — compounding results, not one-off wins." },
+  {
+    no: "01",
+    title: "Discovery",
+    body: "Audits, interviews and data deep-dives to find the real constraint on growth.",
+  },
+  {
+    no: "02",
+    title: "Strategy",
+    body: "Positioning, channel mix and a 90-day roadmap with measurable targets.",
+  },
+  {
+    no: "03",
+    title: "Design",
+    body: "Brand systems, creative concepts and interfaces built to convert.",
+  },
+  {
+    no: "04",
+    title: "Launch",
+    body: "Ship, measure, iterate weekly — compounding results, not one-off wins.",
+  },
 ];
 
 export function Process() {

@@ -121,8 +121,8 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Helping startups, healthcare, e-commerce, and enterprises accelerate growth
-            through creative marketing, branding, and technology.
+            Helping startups, healthcare, e-commerce, and enterprises accelerate growth through
+            creative marketing, branding, and technology.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -184,9 +184,7 @@ export function Hero() {
             />
 
             <div className="animate-float glass absolute top-6 -left-2 hidden rounded-2xl px-4 py-3 sm:block">
-              <p className="text-[0.65rem] tracking-widest text-muted-foreground uppercase">
-                ROAS
-              </p>
+              <p className="text-[0.65rem] tracking-widest text-muted-foreground uppercase">ROAS</p>
               <p className="font-display text-xl font-bold text-primary">4.3x</p>
             </div>
             <div

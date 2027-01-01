@@ -51,8 +51,8 @@ export function CtaAndContact() {
                   Ready To Grow Your <span className="text-gradient">Business?</span>
                 </h2>
                 <p className="mx-auto mt-5 max-w-xl text-ink-foreground/70">
-                  Book a free 30-minute strategy session. We'll map the fastest path to your
-                  next growth milestone — no pitch deck required.
+                  Book a free 30-minute strategy session. We'll map the fastest path to your next
+                  growth milestone — no pitch deck required.
                 </p>
                 <Magnetic className="mt-9">
                   <a

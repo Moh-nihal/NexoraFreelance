@@ -2,12 +2,36 @@ import { Users, BarChart3, Gem, Rocket, MessageCircleHeart, Trophy, Award } from
 import { Reveal, SectionHeading } from "./primitives";
 
 const REASONS = [
-  { icon: Users, title: "Experienced Creative Team", body: "Senior strategists, designers and engineers — no junior handoffs." },
-  { icon: BarChart3, title: "Data Driven Marketing", body: "Every decision tied to attribution, cohorts and real revenue." },
-  { icon: Gem, title: "Premium Design Quality", body: "Award-level craft applied to every pixel, frame and interaction." },
-  { icon: Rocket, title: "Fast Delivery", body: "Weekly sprints and shipping cadence that keeps momentum high." },
-  { icon: MessageCircleHeart, title: "Client Focused", body: "Direct Slack access, transparent reporting, zero account theatre." },
-  { icon: Trophy, title: "Results Oriented", body: "We optimise for pipeline and profit, not vanity impressions." },
+  {
+    icon: Users,
+    title: "Experienced Creative Team",
+    body: "Senior strategists, designers and engineers — no junior handoffs.",
+  },
+  {
+    icon: BarChart3,
+    title: "Data Driven Marketing",
+    body: "Every decision tied to attribution, cohorts and real revenue.",
+  },
+  {
+    icon: Gem,
+    title: "Premium Design Quality",
+    body: "Award-level craft applied to every pixel, frame and interaction.",
+  },
+  {
+    icon: Rocket,
+    title: "Fast Delivery",
+    body: "Weekly sprints and shipping cadence that keeps momentum high.",
+  },
+  {
+    icon: MessageCircleHeart,
+    title: "Client Focused",
+    body: "Direct Slack access, transparent reporting, zero account theatre.",
+  },
+  {
+    icon: Trophy,
+    title: "Results Oriented",
+    body: "We optimise for pipeline and profit, not vanity impressions.",
+  },
 ];
 
 const AWARDS = [
